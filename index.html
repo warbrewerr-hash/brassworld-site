@@ -165,6 +165,16 @@
   .stamp small { display: block; font-size: 12px; letter-spacing: .3em; margin-top: 4px; }
   .stamp small.pre { margin: 0 0 6px; font-size: 16px; letter-spacing: .14em; }
 
+  /* the way under the tarp, to the gallery */
+  .peek { margin: 18px 0 0; text-align: center; font-size: 20px; }
+  .peek a {
+    font-family: "IM Fell English SC", serif; letter-spacing: .06em;
+    color: var(--copper); text-decoration: none;
+    border-bottom: 2px dotted var(--brass-lo); padding-bottom: 1px;
+  }
+  .peek a:hover { color: var(--stamp); border-bottom-style: solid; }
+  .peek a:focus-visible { outline: 2px dashed var(--copper); outline-offset: 4px; }
+
   /* interest button + mechanical counter */
   .interest { margin: 30px 0 0; display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap; }
   .pull {
@@ -307,6 +317,8 @@
     <li>Made for players, not for wallets. No pay-to-win, ever.</li>
     <li>Cultivating the healthiest gaming community of any game out there.</li>
   </ul>
+
+  <p class="peek"><a href="gallery/">Lift a corner of the tarp: pictures from the workshop &rarr;</a></p>
 
   <div class="interest">
     <button class="pull" id="pull" type="button">Count me in</button>

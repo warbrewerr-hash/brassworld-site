@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brassworld: pictures from the workshop</title>
+<meta name="description" content="Pictures and clips from Brassworld, a steampunk indie game from one developer, as it stands today.">
+<meta property="og:title" content="Brassworld: pictures from the workshop">
+<meta property="og:description" content="Canyons, steam machines and molten iron, from a steampunk game still being built.">
+<meta property="og:image" content="https://brassworld.online/gallery/media/pictures/10-the-crushing-wheels.jpg">
+<meta property="og:url" content="https://brassworld.online/gallery/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23b8862f' stroke-width='16' stroke-dasharray='12 9'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23b8862f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Caveat:wght@500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Caveat:wght@500&display=swap"></noscript>
+<style>
+  :root {
+    --ink: #2b1d12;
+    --ink-soft: #5a4330;
+    --paper: #eadcbc;
+    --paper-dark: #d6c197;
+    --brass: #b8862f;
+    --brass-hi: #e3bd6a;
+    --brass-lo: #6e4c17;
+    --copper: #9a4f2c;
+    --stamp: #9b2c1f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    padding: 6vh 18px 10vh;
+    color: var(--paper);
+    font-family: "IM Fell English", Georgia, serif;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(120,72,30,.35), transparent 55%),
+      radial-gradient(ellipse at 50% 120%, rgba(0,0,0,.6), transparent 55%),
+      #241710;
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    opacity: .18;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ---- the paper notice at the top ---- */
+  .sheet {
+    position: relative;
+    width: min(640px, 100%);
+    margin: 0 auto 7vh;
+    padding: 56px 58px 44px;
+    color: var(--ink);
+    transform: rotate(-1deg);
+  }
+  .sheet .paper {
+    position: absolute; inset: 0; z-index: -1;
+    background:
+      radial-gradient(ellipse at 12% 8%, rgba(120,80,30,.22), transparent 30%),
+      radial-gradient(ellipse at 95% 10%, rgba(90,60,25,.25), transparent 25%),
+      radial-gradient(ellipse at 50% 50%, var(--paper) 55%, var(--paper-dark) 100%);
+    box-shadow: 0 30px 60px rgba(0,0,0,.55), 0 4px 10px rgba(0,0,0,.4);
+    border-radius: 2px;
+  }
+  .rivet {
+    position: absolute; width: 18px; height: 18px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, var(--brass-hi), var(--brass) 45%, var(--brass-lo) 100%);
+    box-shadow: 0 2px 3px rgba(0,0,0,.5), inset 0 -1px 1px rgba(0,0,0,.3);
+  }
+  .rivet.tl { top: 18px; left: 20px; }
+  .rivet.tr { top: 22px; right: 17px; }
+  .rivet.bl { bottom: 19px; left: 24px; }
+  .rivet.br { bottom: 16px; right: 21px; }
+  .kicker {
+    font-family: "IM Fell English SC", serif;
+    letter-spacing: .32em; font-size: 13px;
+    color: var(--ink-soft); text-align: center; margin: 0 0 8px;
+  }
+  h1 {
+    margin: 0; text-align: center;
+    font-family: "IM Fell English SC", serif; font-weight: 400;
+    font-size: clamp(44px, 9vw, 72px); line-height: .95; letter-spacing: .04em;
+    text-shadow: 0 1px 0 rgba(255,240,210,.4);
+  }
+  .rule { display: block; margin: 16px auto 22px; width: 78%; height: 14px; }
+  .sheet p { font-size: 20px; line-height: 1.55; margin: 0 0 14px; }
+  .stamp {
+    position: absolute; right: 54px; top: -14px;
+    transform: rotate(7deg);
+    font-family: "IM Fell English SC", serif;
+    color: var(--stamp);
+    border: 4px double var(--stamp);
+    padding: 7px 14px 5px;
+    font-size: 20px; letter-spacing: .14em; line-height: 1; text-align: center;
+    opacity: .9; mix-blend-mode: multiply; border-radius: 4px;
+    background: rgba(234,220,188,.35);
+  }
+  .back {
+    display: inline-block; margin-top: 6px;
+    font-family: "Caveat", cursive; font-size: 24px; color: #2c4a7a;
+    text-decoration: none; transform: rotate(-2deg);
+  }
+  .back:hover { text-decoration: underline; }
+
+  /* ---- the gallery ---- */
+  .wall { width: min(1280px, 100%); margin: 0 auto; }
+  section { margin: 0 0 9vh; }
+  h2 {
+    font-family: "IM Fell English SC", serif; font-weight: 400;
+    font-size: clamp(30px, 5vw, 44px); letter-spacing: .08em;
+    color: var(--brass-hi); margin: 0 0 6px; text-align: center;
+    text-shadow: 0 2px 6px rgba(0,0,0,.6);
+  }
+  .sub { text-align: center; font-size: 19px; color: #cdb995; margin: 0 auto 28px; max-width: 640px; font-style: italic; }
+  .grid {
+    display: grid; gap: 26px;
+    grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
+  }
+  .grid .wide { grid-column: 1 / -1; }
+  @media (min-width: 900px) { .grid .wide { grid-column: span 2; } }
+  figure { margin: 0; }
+  .frame {
+    position: relative; display: block; width: 100%;
+    padding: 9px; border: 0; cursor: zoom-in;
+    border-radius: 5px;
+    background: linear-gradient(150deg, #e9c06e 0%, #a87a2a 35%, #6e4c17 70%, #c99a3e 100%);
+    box-shadow: 0 14px 30px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,240,200,.5);
+  }
+  .frame::before, .frame::after { /* two brass screws on the frame */
+    content: ""; position: absolute; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f6dc9c, #8a6020 70%);
+    box-shadow: 0 1px 1px rgba(0,0,0,.6);
+  }
+  .frame::before { left: 1px; } .frame::after { right: 1px; }
+  .frame img, .frame video {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+    background: #120c08; border-radius: 2px;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.6);
+  }
+  .frame:focus-visible { outline: 2px dashed var(--brass-hi); outline-offset: 5px; }
+  figcaption {
+    margin: 12px 4px 0; font-size: 18px; line-height: 1.4; color: #e6d6b3;
+  }
+  figcaption b { font-family: "IM Fell English SC", serif; font-weight: 400; letter-spacing: .06em; color: var(--brass-hi); }
+  .clip .frame { cursor: default; }
+
+  footer {
+    width: min(1280px, 100%); margin: 0 auto;
+    padding-top: 18px; border-top: 1px dashed rgba(230,200,150,.3);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    font-family: "IM Fell English SC", serif; font-size: 13px; letter-spacing: .2em; color: #b9a27a;
+  }
+  footer a { color: inherit; }
+
+  /* ---- the lightbox ---- */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 10;
+    display: none; align-items: center; justify-content: center; flex-direction: column;
+    padding: 3vh 4vw; background: rgba(14,9,5,.94);
+  }
+  .lightbox.on { display: flex; }
+  .lightbox img {
+    max-width: 100%; max-height: 82vh; border-radius: 3px;
+    box-shadow: 0 0 0 6px #8a6020, 0 0 0 8px #e3bd6a, 0 20px 50px rgba(0,0,0,.7);
+  }
+  .lightbox p { margin: 22px 0 0; font-size: 20px; color: #eadcbc; text-align: center; max-width: 900px; }
+  .lightbox button {
+    position: absolute; background: none; border: 0; color: var(--brass-hi); cursor: pointer;
+    font-family: "IM Fell English SC", serif; font-size: 46px; line-height: 1; padding: 14px;
+    text-shadow: 0 2px 6px rgba(0,0,0,.8);
+  }
+  .lightbox .x { top: 8px; right: 14px; font-size: 40px; }
+  .lightbox .prev { left: 6px; top: 50%; transform: translateY(-50%); }
+  .lightbox .next { right: 6px; top: 50%; transform: translateY(-50%); }
+  .lightbox button:focus-visible { outline: 2px dashed var(--brass-hi); }
+
+  @media (max-width: 620px), (pointer: coarse) { body::after { display: none; } }
+  @media (max-width: 620px) {
+    .sheet { padding: 48px 26px 36px; transform: rotate(-.5deg); }
+    .sheet p { font-size: 18px; }
+    .stamp { right: 46px; top: -16px; font-size: 16px; }
+    figcaption { font-size: 17px; }
+    .lightbox .prev, .lightbox .next { top: auto; bottom: 10px; transform: none; }
+    footer { justify-content: center; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="sheet">
+  <div class="paper"></div>
+  <i class="rivet tl"></i><i class="rivet tr"></i><i class="rivet bl"></i><i class="rivet br"></i>
+  <div class="stamp">Work in<br>progress</div>
+  <p class="kicker">From the workshop</p>
+  <h1>Under the Tarp</h1>
+  <svg class="rule" viewBox="0 0 400 14" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M2 7 C 60 4, 120 10, 185 6.5 M215 7 C 280 4, 330 9.5, 398 6" stroke="#3b2a1b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <circle cx="200" cy="7" r="4.5" fill="none" stroke="#3b2a1b" stroke-width="1.6"/>
+  </svg>
+  <p>A few pictures and clips from Brassworld as it stands today. All of it is still being built, so all of it will keep changing.</p>
+  <a class="back" href="../">&larr; back to the notice</a>
+</header>
+
+<main class="wall">
+
+  <section id="land">
+    <h2>The Wastes</h2>
+    <p class="sub">The canyon country you drive out into.</p>
+    <div class="grid">
+      <figure class="wide"><button class="frame" type="button"><img src="media/thumbs/01-canyon-rim.jpg" data-full="media/pictures/01-canyon-rim.jpg" alt="A cliff rim above a hazy canyon valley" width="800" height="450"></button>
+        <figcaption>The rim of the great canyon, with haze over the valley floor.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/02-cliff-above-the-valley.jpg" data-full="media/pictures/02-cliff-above-the-valley.jpg" alt="A rock face above a valley" width="800" height="450" loading="lazy"></button>
+        <figcaption>A rock face above the valley.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/03-the-cove-walls.jpg" data-full="media/pictures/03-the-cove-walls.jpg" alt="Sandstone walls around a cove" width="800" height="450" loading="lazy"></button>
+        <figcaption>Sandstone walls around a cove.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/04-down-in-the-canyon.jpg" data-full="media/pictures/04-down-in-the-canyon.jpg" alt="The canyon floor below broken cliffs" width="800" height="450" loading="lazy"></button>
+        <figcaption>Down on the canyon floor, below the broken cliffs.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/05-sun-over-the-cove.jpg" data-full="media/pictures/05-sun-over-the-cove.jpg" alt="The sun over the walls of a cove" width="800" height="450" loading="lazy"></button>
+        <figcaption>The sun over the cove.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/06-rock-towers-in-afternoon-light.jpg" data-full="media/pictures/06-rock-towers-in-afternoon-light.jpg" alt="Rock towers in afternoon light" width="800" height="450" loading="lazy"></button>
+        <figcaption>Rock towers in the afternoon light.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/07-the-cove-from-the-air.jpg" data-full="media/pictures/07-the-cove-from-the-air.jpg" alt="A cove seen from the air" width="800" height="450" loading="lazy"></button>
+        <figcaption>The cove from the air.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/08-looking-out-of-a-cave.jpg" data-full="media/pictures/08-looking-out-of-a-cave.jpg" alt="Looking out of a cave at the canyon" width="800" height="450" loading="lazy"></button>
+        <figcaption>Looking out of a cave.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/09-boulder-in-the-cleft.jpg" data-full="media/pictures/09-boulder-in-the-cleft.jpg" alt="A boulder lying in a cleft between two rocks" width="800" height="450" loading="lazy"></button>
+        <figcaption>A boulder that fell into a cleft.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="machines">
+    <h2>The Machines</h2>
+    <p class="sub">Every machine really works: the gears turn the wheels, the engine turns the gears, and steam turns the engine.</p>
+    <div class="grid">
+      <figure class="wide"><button class="frame" type="button"><img src="media/thumbs/10-the-crushing-wheels.jpg" data-full="media/pictures/10-the-crushing-wheels.jpg" alt="The Crushing Wheels, a steam rock crusher in a frame of copper pipe" width="800" height="450" loading="lazy"></button>
+        <figcaption><b>The Crushing Wheels,</b> a steam-driven rock crusher.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/11-the-crusher-from-above.jpg" data-full="media/pictures/11-the-crusher-from-above.jpg" alt="The Crushing Wheels seen from above" width="800" height="450" loading="lazy"></button>
+        <figcaption>The Crushing Wheels from above.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/12-the-steam-engine.jpg" data-full="media/pictures/12-the-steam-engine.jpg" alt="The crusher's steam engine and its big gears" width="800" height="450" loading="lazy"></button>
+        <figcaption>The crusher's own steam engine.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/13-the-crank.jpg" data-full="media/pictures/13-the-crank.jpg" alt="The crank and flywheel of the engine" width="800" height="450" loading="lazy"></button>
+        <figcaption>The crank that drives the wheels.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/14-spring-and-gauge.jpg" data-full="media/pictures/14-spring-and-gauge.jpg" alt="A heavy spring beside a wheel hub, with a travel gauge" width="800" height="450" loading="lazy"></button>
+        <figcaption>The spring lets a wheel give way to a rock too hard to crush, and the gauge shows how far it moved.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/15-bearing-close-up.jpg" data-full="media/pictures/15-bearing-close-up.jpg" alt="A close view of a wheel bearing with a brass ring and hexagon nut" width="800" height="450" loading="lazy"></button>
+        <figcaption>A bearing, up close.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/16-brake-shoe-red-hot.jpg" data-full="media/pictures/16-brake-shoe-red-hot.jpg" alt="A brake shoe glowing red against a flywheel" width="800" height="450" loading="lazy"></button>
+        <figcaption>The brake shoe glowing red after stopping the wheels.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/17-the-clank-at-work.jpg" data-full="media/pictures/17-the-clank-at-work.jpg" alt="The player's copper steam robot turning a valve on the crusher" width="800" height="450" loading="lazy"></button>
+        <figcaption>You play as a little copper steam robot. Here it opens the crusher's steam by hand.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/18-rocks-into-the-crusher.jpg" data-full="media/pictures/18-rocks-into-the-crusher.jpg" alt="Rocks dropping from a funnel between the two crushing wheels" width="800" height="450" loading="lazy"></button>
+        <figcaption>Rock dropping between the wheels.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/19-the-screen-drum.jpg" data-full="media/pictures/19-the-screen-drum.jpg" alt="The Screen Drum, a turning mesh drum with a pressure gauge" width="800" height="450" loading="lazy"></button>
+        <figcaption><b>The Screen Drum,</b> which sorts crushed rock by size.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/20-the-drum-drive.jpg" data-full="media/pictures/20-the-drum-drive.jpg" alt="The gears and engine that turn the Screen Drum" width="800" height="450" loading="lazy"></button>
+        <figcaption>The engine and gears that turn the drum.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/21-the-moulding-machine.jpg" data-full="media/pictures/21-the-moulding-machine.jpg" alt="The Moulding Machine with a sand mould box on its table" width="800" height="600" loading="lazy"></button>
+        <figcaption><b>The Moulding Machine,</b> which packs the sand moulds that metal is poured into.</figcaption></figure>
+      <figure><button class="frame" type="button"><img src="media/thumbs/22-molten-iron-pour.jpg" data-full="media/pictures/22-molten-iron-pour.jpg" alt="Molten iron pouring from a melting pot into a pan" width="800" height="450" loading="lazy"></button>
+        <figcaption>Molten iron pouring from the melting pot.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="truck">
+    <h2>The Euclid</h2>
+    <p class="sub">A steam mining truck for hauling loads home, with the robot beside it for scale.</p>
+    <div class="grid">
+      <figure class="wide"><button class="frame" type="button"><img src="media/thumbs/23-the-euclid-steam-truck.jpg" data-full="media/pictures/23-the-euclid-steam-truck.jpg" alt="A huge rusted steam mining truck with copper chimneys, and the small copper robot standing by its wheel" width="800" height="499" loading="lazy"></button>
+        <figcaption>The model, finished in metal and shown on a plain studio floor, before it goes into the game.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="clips">
+    <h2>In Motion</h2>
+    <p class="sub">Short clips straight from the game. They play when they come into view.</p>
+    <div class="grid">
+      <figure class="clip wide"><div class="frame"><video src="media/clips/01-walking-up-to-the-crusher.mp4" poster="media/clips/01-walking-up-to-the-crusher.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>Walking up to the Crushing Wheels.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/02-the-crusher-running.mp4" poster="media/clips/02-the-crusher-running.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>The Crushing Wheels running.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/03-stopping-the-crusher.mp4" poster="media/clips/03-stopping-the-crusher.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>Stopping the wheels with the brake.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/04-the-clank-opens-the-steam.mp4" poster="media/clips/04-the-clank-opens-the-steam.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>The robot opens the steam, and the wheels start.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/05-the-belt.mp4" poster="media/clips/05-the-belt.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>The conveyor belt running under the Crushing Wheels.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/06-the-screen-drum-turning.mp4" poster="media/clips/06-the-screen-drum-turning.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>The Screen Drum turning.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/07-molten-iron.mp4" poster="media/clips/07-molten-iron.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>Pouring molten iron.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/08-tipping-the-melting-pot.mp4" poster="media/clips/08-tipping-the-melting-pot.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>Tipping the melting pot all the way over.</figcaption></figure>
+      <figure class="clip"><div class="frame"><video src="media/clips/09-the-clanks-fire-and-engine.mp4" poster="media/clips/09-the-clanks-fire-and-engine.jpg" muted loop playsinline controls preload="none" width="1280" height="720"></video></div>
+        <figcaption>The coal fire and the little engine inside the robot's chest.</figcaption></figure>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span><a href="../">brassworld.online</a> &middot; under the tarp</span>
+  <span>From the game in development &middot; December MMXXVI</span>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Picture">
+  <button class="x" type="button" aria-label="Close">&times;</button>
+  <button class="prev" type="button" aria-label="Previous picture">&lsaquo;</button>
+  <img alt="">
+  <p></p>
+  <button class="next" type="button" aria-label="Next picture">&rsaquo;</button>
+</div>
+
+<script>
+/* the lightbox: click a picture to see it whole; arrows, swipes and Escape */
+(function () {
+  var shots = Array.prototype.slice.call(document.querySelectorAll('figure:not(.clip)'));
+  var box = document.getElementById('lightbox');
+  var big = box.querySelector('img');
+  var words = box.querySelector('p');
+  var at = 0, opener = null;
+  function show(i) {
+    at = (i + shots.length) % shots.length;
+    var img = shots[at].querySelector('img');
+    big.src = img.getAttribute('data-full');
+    big.alt = img.alt;
+    words.textContent = shots[at].querySelector('figcaption').textContent;
+  }
+  function open(i, from) { opener = from; show(i); box.classList.add('on'); document.body.style.overflow = 'hidden'; box.querySelector('.x').focus(); }
+  function close() { box.classList.remove('on'); document.body.style.overflow = ''; big.removeAttribute('src'); if (opener) opener.focus(); }
+  shots.forEach(function (fig, i) {
+    var b = fig.querySelector('.frame');
+    b.addEventListener('click', function () { open(i, b); });
+  });
+  box.querySelector('.x').addEventListener('click', close);
+  box.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(at - 1); });
+  box.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(at + 1); });
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(at - 1);
+    else if (e.key === 'ArrowRight') show(at + 1);
+  });
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
+  });
+})();
+
+/* clips play (muted) while they are on screen, unless the visitor asked for less motion */
+(function () {
+  var clips = document.querySelectorAll('video');
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calm || !('IntersectionObserver' in window)) return;
+  var seen = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      var v = en.target;
+      if (en.isIntersecting && en.intersectionRatio >= 0.5) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else if (!v.paused) v.pause();
+    });
+  }, { threshold: [0, 0.5] });
+  clips.forEach(function (v) { seen.observe(v); });
+})();
+</script>
+</body>
+</html>
